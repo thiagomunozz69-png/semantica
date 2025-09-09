@@ -1,0 +1,17 @@
+/*esto es un comentario de css */
+/* propiedad para colocar de fondo*/
+header {
+    background-color: blueviolet;
+    color: blueviolet;
+}
+section{
+    background-color: black;
+    color: rgb(24, 141, 141);
+}
+h2{
+   background-color: aquamarine;
+}
+
+
+
+
